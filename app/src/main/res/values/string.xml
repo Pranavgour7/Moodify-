@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================ -->
+    <!-- APP NAME -->
+    <!-- ============================================ -->
+    <string name="app_name">Moodify</string>
+
+    <!-- ============================================ -->
+    <!-- MAIN ACTIVITY STRINGS -->
+    <!-- ============================================ -->
+    <string name="welcome_message">How are you feeling today?</string>
+    <string name="subtitle_message">Select your mood to get started</string>
+    <string name="select_mood">Select Your Mood</string>
+    <string name="greeting_morning">Good Morning!</string>
+    <string name="greeting_afternoon">Good Afternoon!</string>
+    <string name="greeting_evening">Good Evening!</string>
+    <string name="greeting_night">Good Night!</string>
+
+    <!-- ============================================ -->
+    <!-- MOOD NAMES -->
+    <!-- ============================================ -->
+    <string name="happy">Happy</string>
+    <string name="sad">Sad</string>
+    <string name="chill">Chill</string>
+    <string name="energetic">Energetic</string>
+    <string name="romantic">Romantic</string>
+    <string name="focused">Focused</string>
+
+    <!-- ============================================ -->
+    <!-- MOOD DESCRIPTIONS -->
+    <!-- ============================================ -->
+    <string name="happy_desc">Uplifting and joyful tunes</string>
+    <string name="sad_desc">Melancholic and emotional</string>
+    <string name="chill_desc">Relaxed and calm vibes</string>
+    <string name="energetic_desc">High energy workout beats</string>
+    <string name="romantic_desc">Love and romance</string>
+    <string name="focused_desc">Concentration and productivity</string>
+
+    <!-- ============================================ -->
+    <!-- MOOD SELECTION ACTIVITY -->
+    <!-- ============================================ -->
+    <string name="mood_music_title">%1$s Music</string>
+    <string name="tracks_count">%1$d tracks</string>
+    <string name="no_tracks_available">No tracks available for this mood</string>
+    <string name="loading_tracks">Loading tracks…</string>
+
+    <!-- ============================================ -->
+    <!-- MUSIC PLAYER STRINGS -->
+    <!-- ============================================ -->
+    <string name="now_playing">Now Playing</string>
+    <string name="track_title">Track Title</string>
+    <string name="artist_name">Artist Name</string>
+    <string name="album_name">Album Name</string>
+    <string name="time_zero">0:00</string>
+    <string name="time_default">3:45</string>
+    <string name="unknown_artist">Unknown Artist</string>
+    <string name="unknown_album">Unknown Album</string>
+
+    <!-- ============================================ -->
+    <!-- PLAYER CONTROLS -->
+    <!-- ============================================ -->
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+    <string name="play_pause">Play/Pause</string>
+    <string name="skip_next">Skip to next</string>
+    <string name="skip_previous">Skip to previous</string>
+
+    <!-- ============================================ -->
+    <!-- CONTENT DESCRIPTIONS (Accessibility) -->
+    <!-- ============================================ -->
+    <string name="mood_icon">Mood Icon</string>
+    <string name="track_thumbnail">Track Thumbnail</string>
+    <string name="album_art">Album Art</string>
+    <string name="music_note">Music Note</string>
+    <string name="back_button">Back</string>
+    <string name="menu_button">Menu</string>
+    <string name="more_options">More options</string>
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION -->
+    <!-- ============================================ -->
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+    <string name="library">Library</string>
+    <string name="favorites">Favorites</string>
+    <string name="settings">Settings</string>
+
+    <!-- ============================================ -->
+    <!-- PLAYLIST STRINGS -->
+    <!-- ============================================ -->
+    <string name="create_playlist">Create Playlist</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="remove_from_playlist">Remove from Playlist</string>
+    <string name="playlist_name">Playlist Name</string>
+    <string name="my_playlists">My Playlists</string>
+
+    <!-- ============================================ -->
+    <!-- FAVORITES -->
+    <!-- ============================================ -->
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="favorites_empty">No favorites yet</string>
+    <string name="favorites_empty_desc">Start adding tracks to your favorites</string>
+
+    <!-- ============================================ -->
+    <!-- SEARCH -->
+    <!-- ============================================ -->
+    <string name="search">Search</string>
+    <string name="search_hint">Search for music, artists…</string>
+    <string name="search_results">Search Results</string>
+    <string name="no_results_found">No results found</string>
+    <string name="search_empty">Try searching for something</string>
+
+    <!-- ============================================ -->
+    <!-- ERROR MESSAGES -->
+    <!-- ============================================ -->
+    <string name="error_loading_tracks">Error loading tracks</string>
+    <string name="error_playing_track">Error playing track</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_unknown">Something went wrong</string>
+    <string name="retry">Retry</string>
+
+    <!-- ============================================ -->
+    <!-- SETTINGS -->
+    <!-- ============================================ -->
+    <string name="settings_title">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System Default</string>
+    <string name="audio_quality">Audio Quality</string>
+    <string name="notifications">Notifications</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+
+    <!-- ============================================ -->
+    <!-- NOTIFICATIONS -->
+    <!-- ============================================ -->
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_desc">Controls for music playback</string>
+    <string name="notification_playing">Playing</string>
+    <string name="notification_paused">Paused</string>
+
+    <!-- ============================================ -->
+    <!-- DIALOGS -->
+    <!-- ============================================ -->
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_delete">Delete</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_discard">Discard</string>
+    <string name="dialog_confirm">Confirm</string>
+
+    <!-- ============================================ -->
+    <!-- TOASTS & SNACKBARS -->
+    <!-- ============================================ -->
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    <string name="added_to_playlist">Added to playlist</string>
+    <string name="track_playing">Now playing</string>
+    <string name="shuffle_on">Shuffle enabled</string>
+    <string name="shuffle_off">Shuffle disabled</string>
+    <string name="repeat_on">Repeat enabled</string>
+    <string name="repeat_off">Repeat disabled</string>
+
+    <!-- ============================================ -->
+    <!-- EMPTY STATES -->
+    <!-- ============================================ -->
+    <string name="empty_state_title">Nothing here yet</string>
+    <string name="empty_state_desc">Start exploring music based on your mood</string>
+    <string name="no_internet_title">No Internet Connection</string>
+    <string name="no_internet_desc">Please check your connection and try again</string>
+
+    <!-- ============================================ -->
+    <!-- TIME & DATE -->
+    <!-- ============================================ -->
+    <string name="recently_played">Recently Played</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="this_week">This Week</string>
+    <string name="last_week">Last Week</string>
+
+    <!-- ============================================ -->
+    <!-- STATISTICS -->
+    <!-- ============================================ -->
+    <string name="total_tracks">Total Tracks</string>
+    <string name="listening_time">Listening Time</string>
+    <string name="top_mood">Top Mood</string>
+    <string name="tracks_played">Tracks Played</string>
+
+    <!-- ============================================ -->
+    <!-- SHARING -->
+    <!-- ============================================ -->
+    <string name="share">Share</string>
+    <string name="share_track">Share Track</string>
+    <string name="share_text">Check out this track on Moodify: %1$s by %2$s</string>
+
+    <!-- ============================================ -->
+    <!-- PERMISSIONS -->
+    <!-- ============================================ -->
+    <string name="permission_required">Permission Required</string>
+    <string name="storage_permission_message">Storage permission is needed to play music</string>
+    <string name="grant_permission">Grant Permission</string>
+
+    <!-- ============================================ -->
+    <!-- ONBOARDING -->
+    <!-- ============================================ -->
+    <string name="onboarding_welcome">Welcome to Moodify</string>
+    <string name="onboarding_mood_title">Choose Your Mood</string>
+    <string name="onboarding_mood_desc">Select how you\'re feeling and discover music that matches</string>
+    <string name="onboarding_discover_title">Discover Music</string>
+    <string name="onboarding_discover_desc">Explore curated playlists for every emotion</string>
+    <string name="onboarding_enjoy_title">Enjoy Your Music</string>
+    <string name="onboarding_enjoy_desc">Play, pause, and control your music seamlessly</string>
+    <string name="get_started">Get Started</string>
+    <string name="skip">Skip</string>
+    <string name="next_onboarding">Next</string>
+
+    <!-- ============================================ -->
+    <!-- ABOUT -->
+    <!-- ============================================ -->
+    <string name="about_app">About Moodify</string>
+    <string name="about_description">Moodify helps you discover music based on your current mood. Whether you\'re happy, sad, energetic, or chill, we have the perfect playlist for you.</string>
+    <string name="developed_by">Developed by</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="rate_app">Rate this App</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- ============================================ -->
+    <!-- FORMATTING -->
+    <!-- ============================================ -->
+    <string name="duration_format">%1$d:%2$02d</string>
+    <string name="tracks_format">%1$d tracks</string>
+    <string name="minutes_format">%1$d min</string>
+    <string name="hours_format">%1$d hr %2$d min</string>
+
+</resources>
